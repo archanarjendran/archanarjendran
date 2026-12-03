@@ -7,7 +7,6 @@ I'm an aspiring Software Developer passionate about building practical web appli
 
 ---
 
-
 ## 🛠️ Technical Skills
 
 ### Programming Languages
@@ -32,27 +31,6 @@ I'm an aspiring Software Developer passionate about building practical web appli
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-
-### Frameworks & Web Development
-- Django
-- Django Channels
-- Bootstrap
-- WebSockets
-
-### AI, Machine Learning & NLP
-- Machine Learning
-- Natural Language Processing (NLP)
-- Text Processing
-- Data Analysis
-
-### Database & Tools
-- SQLite
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
-- Kaggle
-
 ---
 
 ## 🚀 Featured Projects
@@ -69,6 +47,7 @@ A real-time messaging application built using Django, Django Channels, and WebSo
 ---
 
 ## 📚 Currently Learning
+
 - Advanced Python Development
 - Django Web Development
 - Machine Learning
@@ -79,3 +58,11 @@ A real-time messaging application built using Django, Django Channels, and WebSo
 ## 📫 Connect With Me
 
 - GitHub: [@archanarjendran](https://github.com/archanarjendran)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=archanarjendran&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=archanarjendran&layout=compact&theme=tokyonight)
